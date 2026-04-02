@@ -11,4 +11,4 @@ A dashboard shows us what happened. ChurnScope tells you what to do next. Every 
 
 # What ChurnScope is Not
 It is not a customer facing product, No customer ever sees or interacts with ChurnScope. It is strctly an internal tool for employees.
-It is not a replacement for human judgment 
+It is not a replacement for human judgment, ChurnScope surfaces signals and probabilities. It tells a customer success manager that an account is at risk, it does not make the call for them. Every insight in the tool is a starting point for a human decision, not a substitute for one.

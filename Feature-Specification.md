@@ -1,4 +1,4 @@
-Overview:
+Overview: 
 ChurnScope is made up of five core pages. Each page is built for specific team, answers a specific question, and enables a specific decision.No page exists for the sake of showing data, every element on every page is there because it helps someone to take a decision.
 
 Design Principles:
